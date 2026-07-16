@@ -171,6 +171,7 @@
 - **[FFTW](https://github.com/FFTW/fftw3)** — 快速傅里叶变换的事实标准库。
 - **[GMP](https://gmplib.org/)** — 任意精度算术库，被 GCC、密码学库等广泛依赖。
 - **[SciPy](https://github.com/scipy/scipy)** — 基于 NumPy 的科学计算算法库。
+- **[pandas](https://github.com/pandas-dev/pandas)** — Python 数据分析的事实标准，数据科学与工程处理的核心库。
 
 ## 多媒体与图形
 
@@ -187,6 +188,7 @@
 - **[dav1d](https://code.videolan.org/videolan/dav1d)** — VideoLAN 的高性能 AV1 解码器，浏览器与播放器广泛采用。
 - **[Cairo](https://gitlab.freedesktop.org/cairo/cairo)** — 2D 矢量图形库，GTK 等的绘图底层。
 - **[PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire)** — 新一代 Linux 音视频路由框架，正取代 PulseAudio/JACK。
+- **[GStreamer](https://gitlab.freedesktop.org/gstreamer/gstreamer)** — 模块化多媒体处理管道框架，Linux 桌面/嵌入式音视频应用的底层基石。
 
 ## GUI 与应用框架
 
@@ -216,6 +218,8 @@
 - **[Apache HTTP Server](https://github.com/apache/httpd)** — 历史上最具影响力的 Web 服务器，长期占据事实标准地位。
 - **[WireGuard](https://git.zx2c4.com/wireguard-linux/)** — 简洁高效的现代 VPN 协议，已并入 Linux 内核。
 - **[Open vSwitch](https://github.com/openvswitch/ovs)** — 软件定义网络 (SDN) 的多层虚拟交换机基石。
+- **[nftables / netfilter](https://git.netfilter.org/nftables)** — Linux 内核包过滤与防火墙框架的现代接口，Linux 网络策略的地基。
+- **[CoreDNS](https://github.com/coredns/coredns)** — 灵活可插拔的 DNS 服务器，Kubernetes 集群 DNS 的事实标准。
 
 ## 分布式系统与协调
 
@@ -265,6 +269,7 @@
 - **[Hugging Face Transformers](https://github.com/huggingface/transformers)** — 预训练模型的事实标准库，NLP/多模态生态的枢纽。
 - **[JAX](https://github.com/jax-ml/jax)** — 可组合的高性能数值计算与自动微分框架。
 - **[XGBoost](https://github.com/dmlc/xgboost)** — 梯度提升树的标杆实现，结构化数据场景常用。
+- **[Ray](https://github.com/ray-project/ray)** — 分布式计算框架，大规模机器学习训练/推理与并行任务调度的主流基石。
 
 ## 地理信息 (GIS)
 
