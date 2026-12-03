@@ -39,3 +39,9 @@
 3. **锚点规则**：GitHub 中文标题锚点会**去掉标点符号**（`、`。`() 等）并把空格转为 `-`。例：`文本、国际化与排版` → `#文本国际化与排版`；`地理信息 (GIS)` → `#地理信息-gis`。
 4. **不重复**：同一项目只在一个分类出现，不做跨分类交叉引用条目。
 5. 无争议优先：拿不准是否够"基石"时，先在对话中确认，而非直接收录冷门项目。
+
+## 每晚链接检查
+
+GitHub Actions 在默认分支于北京时间每天 23:00 检查 README 中的项目记录，也可通过 Actions 页面手动运行。作业跟随重定向，对首次返回 404 的地址间隔至少 5 秒再请求一次。两次均为 404 的记录汇总到同仓库的一个待审 PR，超时、限流和其他错误的记录保留。后续运行会刷新待审 PR，确认的 404 清空后会关闭 PR。`automation/prune-404` 是作业专用分支。
+
+作业使用 GitHub 自动提供的 `GITHUB_TOKEN`。要允许它创建 PR，在仓库 **Settings → Actions → General → Workflow permissions** 中启用 **Allow GitHub Actions to create and approve pull requests**。

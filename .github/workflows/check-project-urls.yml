@@ -1,0 +1,32 @@
+name: Check project links
+
+'on':
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: check-project-urls
+  cancel-in-progress: false
+
+jobs:
+  check-project-urls:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check README project URLs
+        run: python3 scripts/prune_404.py
+      - name: Update the cleanup pull request
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8
+        with:
+          branch: automation/prune-404
+          delete-branch: true
+          add-paths: README.md
+          commit-message: 移除返回 HTTP 404 的项目记录
+          title: 移除返回 HTTP 404 的项目记录
+          body: 以下差异中的项目地址跟随重定向后，两次 GET 请求均返回 HTTP 404。
