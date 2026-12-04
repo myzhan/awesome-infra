@@ -50,7 +50,6 @@
 
 ## 引导与系统初始化
 
-- **[coreboot](https://review.coreboot.org/plugins/gitiles/coreboot)** — 开源固件/BIOS 替代方案的旗舰项目，Chromebook 等大量设备的底层固件基石。
 - **[TianoCore / EDK II](https://github.com/tianocore/edk2)** — UEFI 的参考实现，几乎所有现代 UEFI 固件都基于它构建。
 - **[SeaBIOS](https://github.com/coreboot/seabios)** — 开源的传统 x86 BIOS 实现，QEMU/KVM 与 coreboot 的默认 BIOS。
 - **[OpenSBI](https://github.com/riscv-software-src/opensbi)** — RISC-V 的 SBI 固件参考实现，RISC-V 启动链与特权态接口的基石。
@@ -92,7 +91,6 @@
 - **[glibc](https://sourceware.org/git/glibc.git)** — GNU C 标准库，绝大多数 Linux 用户态程序链接的系统基石。
 - **[musl](https://git.musl-libc.org/cgit/musl)** — 轻量、严格遵循标准的 C 库，Alpine Linux 与大量容器镜像的基础。
 - **[Bionic](https://cs.android.com/android/platform/superproject/main/+/main:bionic/)** — Android 的 C 标准库，支撑整个 Android 用户态运行时。
-- **[BusyBox](https://git.busybox.net/busybox)** — 将大量 Unix 工具集成于单一可执行文件，嵌入式系统与容器镜像的用户态基石。
 - **[Boost](https://github.com/boostorg/boost)** — C++ 生态的准标准库集合，大量特性后来被纳入 C++ 标准。
 - **[PCRE2](https://github.com/PCRE2Project/pcre2)** — 广泛使用的正则表达式库，被大量语言与工具内嵌为正则引擎。
 - **[ncurses](https://github.com/mirror/ncurses)** — 终端文本界面的事实标准库，无数 CLI/TUI 程序的底层。
